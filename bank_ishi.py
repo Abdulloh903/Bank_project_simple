@@ -10,4 +10,3 @@ a,b = map(str, input("Bank nomi va Reyting kiriting: ").split())
 
 bank = Bank(a,b)
 print(bank.write_f())
-
